@@ -1,36 +1,13 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Weihua Zheng - Homepage</title>
-  <meta name="description" content="Weihua Zheng is a Senior Research Engineer at A*STAR, Singapore, working on multilingual LLMs, cultural and multimodal evaluation, machine translation, question answering, and agentic AI.">
-  <meta name="keywords" content="Weihua Zheng, A*STAR, multilingual LLM, cultural LLM, multimodal LLM, machine translation, NLP">
-  <link rel="canonical" href="https://zwh-astar.github.io/">
-
+  <meta name="description" content="Weihua Zheng is a Senior Research Engineer at A*STAR, Singapore, working on multilingual LLMs, cultural and multimodal evaluation, machine translation, question answering, and agentic AI." />
+  <meta name="keywords" content="Weihua Zheng, A*STAR, multilingual LLM, cultural LLM, multimodal LLM, machine translation, NLP" />
+  <link rel="canonical" href="https://zwh-astar.github.io/" />
   <style>
-    .news-list {
-      list-style: none;
-      padding-left: 0;
-    }
-    
-    .news-list li {
-      margin-bottom: 12px;
-      padding-left: 0;
-    }
-    
-    .news-badge {
-      display: inline-block;
-      background: #1f77b4;
-      color: white;
-      font-size: 11px;
-      font-weight: bold;
-      padding: 2px 7px;
-      border-radius: 4px;
-      margin-right: 8px;
-      vertical-align: middle;
-    }
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
@@ -38,26 +15,19 @@
       color: #333;
       background: #f6f7f9;
     }
-
-    a {
-      color: #1f77b4;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
+    a { color: #1f77b4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid #1f77b4; outline-offset: 3px; }
     .container {
       display: flex;
       max-width: 1180px;
       margin: 0 auto;
-      background: #ffffff;
+      background: #fff;
       min-height: 100vh;
       box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
     }
-
     .sidebar {
+      flex: 0 0 285px;
       width: 285px;
       padding: 35px 25px;
       background: #f0f3f7;
@@ -65,593 +35,484 @@
       position: sticky;
       top: 0;
       height: 100vh;
+      overflow-y: auto;
       box-sizing: border-box;
     }
-
     .profile-img {
       width: 165px;
       height: 165px;
       border-radius: 50%;
       object-fit: cover;
       display: block;
-      margin: 0 auto 20px auto;
+      margin: 0 auto 20px;
       background: #ddd;
-      border: 4px solid #ffffff;
+      border: 4px solid #fff;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     }
-
-    .name {
-      text-align: center;
-      font-size: 25px;
-      font-weight: bold;
-      margin-bottom: 8px;
-      color: #222;
-    }
-
-    .title {
-      text-align: center;
-      font-size: 15px;
-      color: #555;
-      margin-bottom: 20px;
-    }
-
-    .info {
-      font-size: 14px;
-      margin-bottom: 25px;
-      text-align: center;
-    }
-
-    .info p {
-      margin: 8px 0;
-    }
-
-    .nav {
-      margin-top: 22px;
-      border-top: 1px solid #d5d9df;
-      padding-top: 15px;
-    }
-
-    .nav a {
-      display: block;
-      padding: 7px 0;
-      color: #333;
-      font-size: 15px;
-    }
-
-    .nav a:hover {
-      color: #1f77b4;
-    }
-
-    .content {
-      flex: 1;
-      padding: 42px 58px;
-      box-sizing: border-box;
-    }
-
-    section {
-      margin-bottom: 45px;
-    }
-
-    h1 {
-      font-size: 32px;
-      margin-top: 0;
-      border-bottom: 2px solid #ddd;
-      padding-bottom: 10px;
-      color: #222;
-    }
-
-    h2 {
-      font-size: 24px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 8px;
-      margin-top: 30px;
-      color: #222;
-    }
-
-    h3 {
-      font-size: 18px;
-      margin-bottom: 6px;
-      color: #333;
-    }
-
-    ul {
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    .tag {
+    .name { text-align: center; font-size: 25px; font-weight: bold; margin-bottom: 8px; color: #222; }
+    .title { text-align: center; font-size: 15px; color: #555; margin-bottom: 20px; }
+    .info { font-size: 14px; margin-bottom: 25px; text-align: center; overflow-wrap: anywhere; }
+    .info p { margin: 8px 0; }
+    .nav { margin-top: 22px; border-top: 1px solid #d5d9df; padding-top: 15px; }
+    .nav a { display: block; padding: 7px 0; color: #333; font-size: 15px; }
+    .nav a:hover { color: #1f77b4; }
+    .content { flex: 1; min-width: 0; padding: 42px 58px; box-sizing: border-box; }
+    section { margin-bottom: 45px; scroll-margin-top: 20px; }
+    h1 { font-size: 32px; margin-top: 0; border-bottom: 2px solid #ddd; padding-bottom: 10px; color: #222; }
+    h2 { font-size: 24px; border-bottom: 1px solid #ddd; padding-bottom: 8px; margin-top: 30px; color: #222; }
+    h3 { font-size: 18px; margin-bottom: 6px; color: #333; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .news-list { list-style: none; padding-left: 0; }
+    .news-list li { margin-bottom: 12px; padding-left: 0; }
+    .news-badge {
       display: inline-block;
-      background: #eef3f8;
-      color: #305070;
-      padding: 4px 9px;
-      border-radius: 5px;
-      font-size: 13px;
-      margin: 4px 4px 4px 0;
-    }
-
-    .paper {
-      margin-bottom: 22px;
-    }
-
-    .paper-title {
+      background: #1f77b4;
+      color: #fff;
+      font-size: 11px;
       font-weight: bold;
-      color: #222;
-      font-size: 17px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-right: 8px;
+      vertical-align: middle;
     }
-
-    .authors {
-      color: #444;
-    }
-
-    .venue {
-      font-style: italic;
-      color: #555;
-      margin: 4px 0 8px 0;
-    }
-
-    .highlight {
-      color: #1f5f99;
-      font-weight: bold;
-    }
-
-    .small-note {
-      font-size: 13px;
-      color: #777;
-    }
-
-    .footer {
-      margin-top: 60px;
-      padding-top: 20px;
-      border-top: 1px solid #ddd;
-      font-size: 13px;
-      color: #777;
-    }
-
+    .tag { display: inline-block; background: #eef3f8; color: #305070; padding: 4px 9px; border-radius: 5px; font-size: 13px; margin: 4px 4px 4px 0; }
+    .paper { margin-bottom: 22px; }
+    .paper-title { font-weight: bold; color: #222; font-size: 17px; }
+    .authors { color: #444; }
+    .venue { font-style: italic; color: #555; margin: 4px 0 8px; }
+    .highlight { color: #1f5f99; font-weight: bold; }
+    .small-note { font-size: 13px; color: #777; }
+    .publication-year { margin: 30px 0 18px; color: #1f5f99; }
+    .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 13px; color: #777; }
     @media (max-width: 850px) {
-      .container {
-        flex-direction: column;
-      }
-
-      .sidebar {
-        width: 100%;
-        height: auto;
-        position: relative;
-      }
-
-      .content {
-        padding: 30px 24px;
-      }
-
-      .nav {
-        text-align: center;
-      }
-
-      .nav a {
-        display: inline-block;
-        margin: 0 8px;
-      }
+      .container { flex-direction: column; }
+      .sidebar { flex: auto; width: 100%; height: auto; position: relative; border-right: 0; border-bottom: 1px solid #dcdfe5; }
+      .content { padding: 30px 24px; }
+      .nav { text-align: center; }
+      .nav a { display: inline-block; margin: 0 8px; }
     }
   </style>
-
 </head>
-
 <body>
   <div class="container">
-
-```
-<!-- Left sidebar -->
-<aside class="sidebar">
-  <img src="assets/profile.jpg" alt="Weihua Zheng" class="profile-img" />
-
-  <div class="name">Weihua Zheng</div>
-
-  <div class="title">
-    Senior Research Engineer<br />
-    A*STAR, Singapore
-  </div>
-
-  <div class="info">
-    <p>Singapore</p>
-    <p>Email: zwh13006187307@gmail.com</p>
-    <p>
-      <a href="https://scholar.google.com/citations?user=ElEaLSgAAAAJ&amp;hl=zh-CN" target="_blank">Google Scholar</a> |
-      <a href="https://github.com/ZWH-ASTAR" target="_blank">GitHub</a> |
-      <a href="https://www.linkedin.com/in/zheng-weihua-a5805617a/" target="_blank">LinkedIn</a>
-    </p>
-  </div>
-
-  <nav class="nav">
-    <a href="#about">About Me</a>
-    <a href="#news">News</a>
-    <a href="#research">Research Interests</a>
-    <a href="#publications">Publications</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Research Experience</a>
-    <a href="#education">Education</a>
-    <a href="#service">Service</a>
-  </nav>
-</aside>
-
-<!-- Main content -->
-<main class="content">
-
-  <section id="about">
-    <h1>Weihua Zheng</h1>
-
-  <p>
-    I am a Senior Research Engineer at <span class="highlight">A*STAR, Singapore</span>.
-    I am also a part-time PhD student supervised by
-    <a href="https://www.roylee.sg/" target="_blank" rel="noopener noreferrer">Prof. Roy Ka-Wei Lee</a>.
-    My research focuses on multilingual large language models, cultural and multimodal
-    evaluation, machine translation, question answering, and agentic AI systems.
-  </p>
-  
-  <p>
-    My work spans both research and applied NLP system development. I have contributed
-    to real-world multilingual translation systems, operational text understanding
-    systems, and recent research on multilingual LLMs, cultural evaluation, multimodal
-    reasoning, LLM safety, and agentic AI evaluation.
-  </p>
-  
-  <p>
-    I am particularly interested in building reliable and culturally-aware AI systems
-    for multilingual and multimodal scenarios. My recent work studies how large language
-    models reason across languages, cultures, and modalities, with an emphasis on
-    evaluation, benchmark construction, and practical NLP applications.
-  </p>
-  </section>
-
-  <section id="news">
-    <h2>News</h2>
-  
-    <ul class="news-list">
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>May 2026:</strong> SemEval-2026 Task 7, which we are co-organizing, has been officially launched.
-        We warmly welcome your participation!
-        [<a href="https://semeval.github.io/SemEval2026/tasks.html" target="_blank">task page</a>]
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>April 2026:</strong> Our work <em>MMAC: A Multilingual, Multimodal Alignment Framework
-        for Cultural Grounding Evaluation</em> was accepted to ACL 2026. Many thanks to our collaborators
-        from eight different countries for their support!
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>December 2025:</strong> Our work <em>BLEnD-Vis: Benchmarking Multimodal Cultural
-        Understanding in Vision Language Models</em> was accepted to EACL 2026.
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>November 2025:</strong> Our work <em>AdaMCoT: Rethinking Cross-Lingual Factual Reasoning
-        Through Adaptive Multilingual Chain-of-Thought</em> was accepted to AAAI 2026 as an Oral Paper.
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>August 2025:</strong> Our work <em>CCL-XCoT: An Efficient Cross-Lingual Knowledge Transfer
-        Method for Mitigating Hallucination Generation</em> was accepted to EMNLP 2025.
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>2023–2024:</strong> Built and deployed social media translation engines for
-        Malay-to-English, Chinese-to-English, and Tamil-to-English under the Online Trust and
-        Safety Research Programme.
-      </li>
-  
-      <li>
-        <span class="news-badge">NEWS</span>
-        <strong>2019–Present:</strong> Served as technical lead for Singapore Translate
-        Together, developing and maintaining the translation models and backend application.
-      </li>
-    </ul>
-  </section>
-
-  <section id="research">
-    <h2>Research Interests</h2>
-
-    <p>
-      <span class="tag">Multilingual LLM</span>
-      <span class="tag">Cultural LLM</span>
-      <span class="tag">Multimodal LLM</span>
-      <span class="tag">AI Agent</span>
-      <span class="tag">Machine Translation</span>
-      <span class="tag">Cross-Lingual Reasoning</span>
-      <span class="tag">LLM Evaluation</span>
-      <span class="tag">Question Answering</span>
-      <span class="tag">LLM Safety</span>
-    </p>
-
-    <ul>
-      <li>Multilingual and cross-lingual large language models</li>
-      <li>Culturally-grounded evaluation of LLMs and vision-language models</li>
-      <li>Multimodal benchmark construction across text, image, and speech</li>
-      <li>Cross-lingual reasoning and hallucination mitigation</li>
-      <li>Agentic AI systems and process-level evaluation</li>
-      <li>Machine translation, social media translation, and applied NLP systems</li>
-    </ul>
-  </section>
-
-  <section id="publications">
-    <h2>Selected Publications</h2>
-
-    <div class="paper">
-      <div class="paper-title">
-        AdaMCoT: Rethinking Cross-Lingual Factual Reasoning Through Adaptive Multilingual Chain-of-Thought
+    <!-- Left sidebar -->
+    <aside class="sidebar">
+      <img src="assets/profile.jpg" alt="Weihua Zheng" class="profile-img" width="165" height="165" />
+      <div class="name">Weihua Zheng</div>
+      <div class="title">Senior Research Engineer<br />A*STAR, Singapore</div>
+      <div class="info">
+        <p>Singapore</p>
+        <p>Email: <a href="mailto:zwh13006187307@gmail.com">zwh13006187307@gmail.com</a></p>
+        <p>
+          <a href="https://scholar.google.com/citations?user=ElEaLSgAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Google Scholar</a> |
+          <a href="https://github.com/ZWH-ASTAR" target="_blank" rel="noopener noreferrer">GitHub</a> |
+          <a href="https://www.linkedin.com/in/zheng-weihua-a5805617a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </div>
-      <div class="authors">
-        Weihua Zheng, Xin Huang, Zhengyuan Liu, Tarun Kumar Vangani, Bowei Zou,
-        Xiyan Tao, Yuhao Wu, Ai Ti Aw, Nancy F. Chen, Roy Ka-Wei Lee
-      </div>
-      <div class="venue">AAAI (Oral) 2026</div>
-      <div>
-        [<a href="https://arxiv.org/abs/2501.16154" target="_blank">paper</a>]
-        [<a href="https://github.com/Social-AI-Studio/AdaMCoT" target="_blank">code</a>]
-      </div>
-    </div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About Me</a>
+        <a href="#news">News</a>
+        <a href="#research">Research Interests</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Research Experience</a>
+        <a href="#education">Education</a>
+        <a href="#service">Service</a>
+      </nav>
+    </aside>
 
-    <div class="paper">
-      <div class="paper-title">
-        CCL-XCoT: An Efficient Cross-Lingual Knowledge Transfer Method for Mitigating Hallucination Generation
-      </div>
-      <div class="authors">
-        Weihua Zheng, Roy Ka-Wei Lee, Zhengyuan Liu, Kui Wu, AiTi Aw, Bowei Zou
-      </div>
-      <div class="venue">EMNLP 2025</div>
-      <div>
-        [<a href="https://arxiv.org/abs/2507.14239" target="_blank">paper</a>]
-      </div>
-    </div>
+    <!-- Main content -->
+    <main class="content">
+      <section id="about">
+        <h1>Weihua Zheng</h1>
+        <p>
+          I am a Senior Research Engineer at <span class="highlight">A*STAR, Singapore</span>.
+          I am also a part-time PhD student supervised by
+          <a href="https://www.roylee.sg/" target="_blank" rel="noopener noreferrer">Prof. Roy Ka-Wei Lee</a>.
+          My research focuses on multilingual large language models, cultural and multimodal
+          evaluation, machine translation, question answering, and agentic AI systems.
+        </p>
+        <p>
+          My work spans both research and applied NLP system development. I have contributed
+          to real-world multilingual translation systems, operational text understanding
+          systems, and recent research on multilingual LLMs, cultural evaluation, multimodal
+          reasoning, LLM safety, and agentic AI evaluation.
+        </p>
+        <p>
+          I am particularly interested in building reliable and culturally-aware AI systems
+          for multilingual and multimodal scenarios. My recent work studies how large language
+          models reason across languages, cultures, and modalities, with an emphasis on
+          evaluation, benchmark construction, and practical NLP applications.
+        </p>
+      </section>
 
-    <div class="paper">
-      <div class="paper-title">
-        BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models
-      </div>
-      <div class="authors">
-        Bryan Chen Zhengyu Tan, Weihua Zheng, Zhengyuan Liu, Nancy F. Chen,
-        Hwaran Lee, Kenny Tsu Wei Choo, Roy Ka-Wei Lee
-      </div>
-      <div class="venue">EACL 2026</div>
-    </div>
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news-list">
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>2026:</strong> <em>CultureConverse: A Multilingual Multi-turn Simulation Harness
+            for Culturally Grounded Assistance in East and Southeast Asia</em> was published at EMNLP 2026,
+            and <em>RegioZH: Unveiling Comprehension Disparities across Regional Chinese Varieties
+            in LLMs</em> appeared in Findings of EMNLP 2026.
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>2026:</strong> Our paper <em>Bridging Linguistic Gaps: Cross-Lingual Mapping
+            in Pre-Training and Dataset for Enhanced Multilingual LLM Performance</em> was published
+            in ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP).
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>May 2026:</strong> SemEval-2026 Task 7, which we are co-organizing, was officially launched.
+            [<a href="https://semeval.github.io/SemEval2026/tasks.html" target="_blank" rel="noopener noreferrer">task page</a>]
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>April 2026:</strong> Our work <em>MMAC: A Multilingual, Multimodal Alignment Framework
+            for Cultural Grounding Evaluation</em> was accepted to ACL 2026. Many thanks to our
+            collaborators from eight different countries for their support!
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>December 2025:</strong> Our work <em>BLEnD-Vis: Benchmarking Multimodal Cultural
+            Understanding in Vision Language Models</em> was accepted to EACL 2026.
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>November 2025:</strong> Our work <em>AdaMCoT: Rethinking Cross-Lingual Factual Reasoning
+            Through Adaptive Multilingual Chain-of-Thought</em> was accepted to AAAI 2026 as an Oral Paper.
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>August 2025:</strong> Our work <em>CCL-XCoT: An Efficient Cross-Lingual Knowledge Transfer
+            Method for Mitigating Hallucination Generation</em> was accepted to EMNLP 2025.
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>2023–2024:</strong> Built and deployed social media translation engines for
+            Malay-to-English, Chinese-to-English, and Tamil-to-English under the Online Trust and
+            Safety Research Programme.
+          </li>
+          <li>
+            <span class="news-badge">NEWS</span>
+            <strong>2019–Present:</strong> Served as technical lead for Singapore Translate
+            Together, developing and maintaining the translation models and backend application.
+          </li>
+        </ul>
+      </section>
 
-    <div class="paper">
-      <div class="paper-title">
-        MMA-ASIA: A Multilingual and Multimodal Alignment Framework for Culturally-Grounded Evaluation
-      </div>
-      <div class="authors">
-        Weihua Zheng, Zhengyuan Liu, Tanmoy Chakraborty, Weiwen Xu, Xiaoxue Gao,
-        Bryan Chen Zhengyu Tan, Bowei Zou, Chang Liu, Yujia Hu, Xing Xie,
-        Xiaoyuan Yi, Jing Yao, Chaojun Wang, Long Li, Rui Liu, Huiyao Liu,
-        Koji Inoue, Ryuichi Sumida, Tatsuya Kawahara, Fan Xu, Lingyu Ye,
-        Wei Tian, Dongjun Kim, Jimin Jung, Jaehyung Seo, Nadya Yuki Wangsajaya,
-        Pham Minh Duc, Ojasva Saxena, Palash Nandi, Xiyan Tao, Wiwik Karlina,
-        Tuan Luong, Keertana Arun Vasan, Roy Ka-Wei Lee, Nancy F. Chen
-      </div>
-      <div class="venue">ACL, 2026</div>
-      <div>
-        [<a href="https://arxiv.org/abs/2510.08608" target="_blank">paper</a>]
-      </div>
-    </div>
+      <section id="research">
+        <h2>Research Interests</h2>
+        <p>
+          <span class="tag">Multilingual LLM</span>
+          <span class="tag">Cultural LLM</span>
+          <span class="tag">Multimodal LLM</span>
+          <span class="tag">AI Agent</span>
+          <span class="tag">Machine Translation</span>
+          <span class="tag">Cross-Lingual Reasoning</span>
+          <span class="tag">LLM Evaluation</span>
+          <span class="tag">Question Answering</span>
+          <span class="tag">LLM Safety</span>
+        </p>
+        <ul>
+          <li>Multilingual and cross-lingual large language models</li>
+          <li>Culturally-grounded evaluation of LLMs and vision-language models</li>
+          <li>Multimodal benchmark construction across text, image, and speech</li>
+          <li>Cross-lingual reasoning and hallucination mitigation</li>
+          <li>Agentic AI systems and process-level evaluation</li>
+          <li>Machine translation, social media translation, and applied NLP systems</li>
+        </ul>
+      </section>
 
-    <div class="paper">
-      <div class="paper-title">
-        Evaluating Code-Switching Translation with Large Language Models
-      </div>
-      <div class="authors">
-        Muhammad Huzaifah, Weihua Zheng, Nattapol Chanpaisit, Kui Wu
-      </div>
-      <div class="venue">COLING, 2024</div>
-      <div>
-        [<a href="https://aclanthology.org/2024.lrec-main.565.pdf" target="_blank">paper</a>]
-      </div>
-    </div>
+      <section id="publications">
+        <h2>Publications &amp; Preprints</h2>
+        <p class="small-note">
+          Publications and preprints are grouped by year. For the complete author lists and
+          up-to-date citation information, please see my
+          <a href="https://scholar.google.com/citations?user=ElEaLSgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.
+        </p>
 
-    <p class="small-note">
-      For the complete and up-to-date publication list, please see my Google Scholar profile.
-    </p>
-  </section>
+        <h3 class="publication-year">2026</h3>
 
-  <section id="projects">
-    <h2>Selected Projects</h2>
+        <div class="paper">
+          <div class="paper-title">CulSTAR: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, B. C. Z. Tan, W. Xu, H. Wu, R. Cao, X. Tao, X. Xie, X. Yi, J. Yao, et al.</div>
+          <div class="venue">arXiv preprint, 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2611.35818" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:4DMP91E08xMC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-    <div class="paper">
-      <div class="paper-title">
-        Singapore Translate Together
-      </div>
-      <div class="venue">Jul 2019 – Present</div>
+        <div class="paper">
+          <div class="paper-title">The Butterfly Effect of Language-Specific Components in Multilingual Vision-Language Models</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, R. Cao, X. Tao, Z. Liu, N. F. Chen, R. K.-W. Lee</div>
+          <div class="venue">arXiv preprint, 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2611.35792" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:aqlVkmm33-oC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        SG Translate Together (SGTT) is Singapore’s public translation web portal powered by
-        the government’s SG Translate neural machine translation engine. It provides
-        bi-directional, Singapore-context translations across the four official languages:
-        English, Chinese, Malay, and Tamil.
-      </p>
+        <div class="paper">
+          <div class="paper-title">CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia</div>
+          <div class="authors">B. C. Z. Tan, <strong>Weihua Zheng</strong>, T. T. Doan, B. N. Doan, J. W. Peh, X. Yi, J. Yao, X. Xie, et al.</div>
+          <div class="venue">EMNLP 2026</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:MXK_kJrjxJIC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
 
-      <p>
-        The platform was developed jointly by MDDI, formerly MCI, and A*STAR’s I²R, with
-        support from the TRANS Grant. SGTT also aggregates translation resources and community
-        initiatives for Singapore’s multilingual society.
-      </p>
+        <div class="paper">
+          <div class="paper-title">RegioZH: Unveiling Comprehension Disparities across Regional Chinese Varieties in LLMs</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, W. Kui, T. T. Doan, L. Jingxia, A. Aw, N. Chen, R. K.-W. Lee</div>
+          <div class="venue">Findings of EMNLP 2026</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:YOwf2qJgpHMC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
 
-      <p>
-        I served as the technical lead for this project, responsible for developing the
-        translation models and the backend application. I continue to maintain the entire
-        translation engine stack.
-      </p>
+        <div class="paper">
+          <div class="paper-title">Whose Values, Which Contexts, and What Signals? Grounding Cultural Value Alignment with Re3Culture</div>
+          <div class="authors">J. Yao, H. Hwang, <strong>Weihua Zheng</strong>, B. C. Z. Tan, J. W. Peh, D. Raharja, J. Y. Bak, et al.</div>
+          <div class="venue">arXiv preprint, 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2610.41793" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:_kc_bZDykSQC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        <span class="tag">Machine Translation</span>
-        <span class="tag">Large Language Models</span>
-        <span class="tag">Backend Development</span>
-        <span class="tag">Model Deployment</span>
-        <span class="tag">Multilingual NLP</span>
-      </p>
-    </div>
+        <div class="paper">
+          <div class="paper-title">CulturalRiddles: A Multicultural Benchmark of Riddles</div>
+          <div class="authors">M. Chiffon Nguyen, T. Hu, V. Anbalagan, H. Gagnier, P. Sadeghi, F. Abdou, et al.</div>
+          <div class="venue">arXiv preprint, 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2610.29968" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:M3ejUd6NZC8C" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-    <div class="paper">
-      <div class="paper-title">
-        National Multimodal LLM Programme
-      </div>
-      <div class="venue">Jun 2024 – Jun 2025</div>
+        <div class="paper">
+          <div class="paper-title">Bridging Linguistic Gaps: Cross-Lingual Mapping in Pre-Training and Dataset for Enhanced Multilingual LLM Performance</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, C. Liu, Z. Liu, X. Huang, K. Wu, M. H. M. Shahrin, A. Aw, R. K.-W. Lee</div>
+          <div class="venue">ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 2026</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:Se3iqnhoufwC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
 
-      <p>
-        I was involved in a sub-project under the Research Pillar of Singapore’s National
-        Multimodal LLM Programme. In this project, we formed an academic collaboration with
-        Korea University to advance research on large language model safety.
-      </p>
+        <div class="paper">
+          <div class="paper-title">MMAC: A Multilingual, Multimodal Alignment Framework for Cultural Grounding Evaluation</div>
+          <div class="authors">
+            <strong>Weihua Zheng</strong>, Zhengyuan Liu, Tanmoy Chakraborty, Weiwen Xu, Xiaoxue Gao,
+            Bryan Chen Zhengyu Tan, Bowei Zou, Chang Liu, Yujia Hu, Xing Xie,
+            Xiaoyuan Yi, Jing Yao, Chaojun Wang, Long Li, Rui Liu, Huiyao Liu,
+            Koji Inoue, Ryuichi Sumida, Tatsuya Kawahara, Fan Xu, Lingyu Ye,
+            Wei Tian, Dongjun Kim, Jimin Jung, Jaehyung Seo, Nadya Yuki Wangsajaya,
+            Pham Minh Duc, Ojasva Saxena, Palash Nandi, Xiyan Tao, Wiwik Karlina,
+            Tuan Luong, Keertana Arun Vasan, Roy Ka-Wei Lee, Nancy F. Chen
+          </div>
+          <div class="venue">ACL 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2510.08608" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:8k81kl-MbHgC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        We introduced a novel and efficient approach for mitigating hallucinations in
-        multilingual LLMs by promoting knowledge transfer between high-resource and
-        low-resource languages. This work has been accepted to EMNLP 2025.
-      </p>
+        <div class="paper">
+          <div class="paper-title">SemEval-2026 Task 7: Everyday Knowledge across Diverse Languages and Cultures</div>
+          <div class="authors">N. Ousidhoum, J. Myung, C. Perez-Almendros, J. Jin, A. Keleg, M. Beloucif, et al.</div>
+          <div class="venue">Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval), 2026</div>
+          <div>
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:hqOjcs7Dif8C" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+            [<a href="https://semeval.github.io/SemEval2026/tasks.html" target="_blank" rel="noopener noreferrer">task page</a>]
+          </div>
+        </div>
 
-      <p>
-        <span class="tag">Large Language Models</span>
-        <span class="tag">LLM Safety</span>
-        <span class="tag">Multilingual LLM</span>
-        <span class="tag">Hallucination Mitigation</span>
-        <span class="tag">Python</span>
-        <span class="tag">PyTorch</span>
-      </p>
-    </div>
+        <div class="paper">
+          <div class="paper-title">BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models</div>
+          <div class="authors">Bryan Chen Zhengyu Tan, <strong>Weihua Zheng</strong>, Zhengyuan Liu, Nancy F. Chen, Hwaran Lee, Kenny Tsu Wei Choo, Roy Ka-Wei Lee</div>
+          <div class="venue">EACL 2026</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:LkGwnXOMwfcC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
 
-    <div class="paper">
-      <div class="paper-title">
-        Online Trust and Safety (OTS) Research Programme
-      </div>
-      <div class="venue">Apr 2023 – Apr 2024</div>
+        <div class="paper">
+          <div class="paper-title">AdaMCoT: Rethinking Cross-Lingual Factual Reasoning Through Adaptive Multilingual Chain-of-Thought</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, Xin Huang, Zhengyuan Liu, Tarun Kumar Vangani, Bowei Zou, Xiyan Tao, Yuhao Wu, Ai Ti Aw, Nancy F. Chen, Roy Ka-Wei Lee</div>
+          <div class="venue">AAAI 2026 <span class="highlight">(Oral)</span></div>
+          <div>
+            [<a href="https://arxiv.org/abs/2501.16154" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://github.com/Social-AI-Studio/AdaMCoT" target="_blank" rel="noopener noreferrer">code</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:_FxGoFyzp5QC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        The Online Trust and Safety (OTS) Research Programme is a funding initiative from
-        the Ministry of Digital Development and Information (MDDI). It is part of the Smart
-        Nation and Digital Economy domain of the Research, Innovation and Enterprise 2025
-        programme administered by the National Research Foundation.
-      </p>
+        <div class="paper">
+          <div class="paper-title">From Perception to Action: An Interactive Benchmark for Vision Reasoning</div>
+          <div class="authors">Y. Wu, M. Song, Y. Lan, L. Wang, Z. Hu, Y. Xiao, H. Zhou, <strong>Weihua Zheng</strong>, D. Raharja, et al.</div>
+          <div class="venue">arXiv preprint, 2026</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2602.21015" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:ufrVoPGSRksC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        The programme aims to develop technological capabilities to combat online harms and
-        align translation efforts with high-impact use cases.
-      </p>
+        <h3 class="publication-year">2025</h3>
+        <div class="paper">
+          <div class="paper-title">CCL-XCoT: An Efficient Cross-Lingual Knowledge Transfer Method for Mitigating Hallucination Generation</div>
+          <div class="authors"><strong>Weihua Zheng</strong>, Roy Ka-Wei Lee, Zhengyuan Liu, Kui Wu, Ai Ti Aw, Bowei Zou</div>
+          <div class="venue">EMNLP 2025</div>
+          <div>
+            [<a href="https://arxiv.org/abs/2507.14239" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        I served as the developer for the Social Media Translation Engines in this project,
-        building and deploying Malay-to-English, Chinese-to-English, and Tamil-to-English
-        translation engines specialized for social media content.
-      </p>
+        <h3 class="publication-year">2024</h3>
+        <div class="paper">
+          <div class="paper-title">Evaluating Code-Switching Translation with Large Language Models</div>
+          <div class="authors">Muhammad Huzaifah, <strong>Weihua Zheng</strong>, Nattapol Chanpaisit, Kui Wu</div>
+          <div class="venue">LREC-COLING 2024</div>
+          <div>
+            [<a href="https://aclanthology.org/2024.lrec-main.565.pdf" target="_blank" rel="noopener noreferrer">paper</a>]
+            [<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]
+          </div>
+        </div>
 
-      <p>
-        <span class="tag">Machine Translation</span>
-        <span class="tag">Social Media Translation</span>
-        <span class="tag">Malay-to-English</span>
-        <span class="tag">Chinese-to-English</span>
-        <span class="tag">Tamil-to-English</span>
-        <span class="tag">Python</span>
-      </p>
-    </div>
+        <h3 class="publication-year">2023</h3>
+        <div class="paper">
+          <div class="paper-title">Controlling Facial Attribute Synthesis by Disentangling Attribute Feature Axes in Latent Space</div>
+          <div class="authors">Q. Wei, <strong>Weihua Zheng</strong>, Y. Li, Z. Cheng, Z. Zeng, X. Yang</div>
+          <div class="venue">IEEE International Conference on Image Processing (ICIP), 2023, pp. 346–350</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
 
-    <div class="paper">
-      <div class="paper-title">
-        Multilingual and Cultural LLM Evaluation
-      </div>
+        <h3 class="publication-year">2022</h3>
+        <div class="paper">
+          <div class="paper-title">SG Translate Together-Uplifting Singapore’s Translation Standards with the Community through Technology</div>
+          <div class="authors">L. S. Li, A. Sim, G. Kanagarajah, S. Amirah, F. Y. Xiang, G. Ayathorai, S. M. Rasol, et al.</div>
+          <div class="venue">Proceedings of the 15th Biennial Conference of the Association for Machine Translation in the Americas (AMTA), 2022</div>
+          <div>[<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ElEaLSgAAAAJ&amp;citation_for_view=ElEaLSgAAAAJ:u-x6o8ySG0sC" target="_blank" rel="noopener noreferrer">Google Scholar</a>]</div>
+        </div>
+      </section>
 
-      <p>
-        I work on multilingual, multimodal, and culturally-grounded evaluation for large
-        language models and vision-language models. My recent research studies how LLMs
-        reason across languages, cultures, and modalities, with a focus on benchmark
-        construction, cultural alignment, and robustness evaluation.
-      </p>
+      <section id="projects">
+        <h2>Selected Projects</h2>
+        <div class="paper">
+          <div class="paper-title">Singapore Translate Together</div>
+          <div class="venue">Jul 2019 – Present</div>
+          <p>SG Translate Together (SGTT) is Singapore’s public translation web portal powered by
+            the government’s SG Translate neural machine translation engine. It provides
+            bi-directional, Singapore-context translations across the four official languages:
+            English, Chinese, Malay, and Tamil.</p>
+          <p>The platform was developed jointly by MDDI, formerly MCI, and A*STAR’s I²R, with
+            support from the TRANS Grant. SGTT also aggregates translation resources and community
+            initiatives for Singapore’s multilingual society.</p>
+          <p>I served as the technical lead for this project, responsible for developing the
+            translation models and the backend application. I continue to maintain the entire
+            translation engine stack.</p>
+          <p>
+            <span class="tag">Machine Translation</span>
+            <span class="tag">Large Language Models</span>
+            <span class="tag">Backend Development</span>
+            <span class="tag">Model Deployment</span>
+            <span class="tag">Multilingual NLP</span>
+          </p>
+        </div>
+        <div class="paper">
+          <div class="paper-title">National Multimodal LLM Programme</div>
+          <div class="venue">Jun 2024 – Jun 2025</div>
+          <p>I was involved in a sub-project under the Research Pillar of Singapore’s National
+            Multimodal LLM Programme. In this project, we formed an academic collaboration with
+            Korea University to advance research on large language model safety.</p>
+          <p>We introduced a novel and efficient approach for mitigating hallucinations in
+            multilingual LLMs by promoting knowledge transfer between high-resource and
+            low-resource languages. This work has been accepted to EMNLP 2025.</p>
+          <p>
+            <span class="tag">Large Language Models</span>
+            <span class="tag">LLM Safety</span>
+            <span class="tag">Multilingual LLM</span>
+            <span class="tag">Hallucination Mitigation</span>
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+          </p>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Online Trust and Safety (OTS) Research Programme</div>
+          <div class="venue">Apr 2023 – Apr 2024</div>
+          <p>The Online Trust and Safety (OTS) Research Programme is a funding initiative from
+            the Ministry of Digital Development and Information (MDDI). It is part of the Smart
+            Nation and Digital Economy domain of the Research, Innovation and Enterprise 2025
+            programme administered by the National Research Foundation.</p>
+          <p>The programme aims to develop technological capabilities to combat online harms and
+            align translation efforts with high-impact use cases.</p>
+          <p>I served as the developer for the Social Media Translation Engines in this project,
+            building and deploying Malay-to-English, Chinese-to-English, and Tamil-to-English
+            translation engines specialized for social media content.</p>
+          <p>
+            <span class="tag">Machine Translation</span>
+            <span class="tag">Social Media Translation</span>
+            <span class="tag">Malay-to-English</span>
+            <span class="tag">Chinese-to-English</span>
+            <span class="tag">Tamil-to-English</span>
+            <span class="tag">Python</span>
+          </p>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Multilingual and Cultural LLM Evaluation</div>
+          <p>I work on multilingual, multimodal, and culturally-grounded evaluation for large
+            language models and vision-language models. My recent research studies how LLMs
+            reason across languages, cultures, and modalities, with a focus on benchmark
+            construction, cultural alignment, and robustness evaluation.</p>
+          <p>
+            <span class="tag">Cultural LLM</span>
+            <span class="tag">Multimodal LLM</span>
+            <span class="tag">Benchmark Construction</span>
+            <span class="tag">LLM Evaluation</span>
+            <span class="tag">Cross-Lingual Reasoning</span>
+          </p>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Agentic AI and Process-Level Evaluation</div>
+          <p>I study multi-stage agentic systems, including process-level reliability,
+            error localization, tool-use evaluation, and reasoning trace analysis.
+            My interest is in understanding not only whether an AI system produces the
+            correct final answer, but also where and why errors occur during the reasoning
+            or tool-use process.</p>
+          <p>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Process Evaluation</span>
+            <span class="tag">Error Localization</span>
+            <span class="tag">Tool Use</span>
+            <span class="tag">LLM Evaluation</span>
+          </p>
+        </div>
+      </section>
 
-      <p>
-        <span class="tag">Cultural LLM</span>
-        <span class="tag">Multimodal LLM</span>
-        <span class="tag">Benchmark Construction</span>
-        <span class="tag">LLM Evaluation</span>
-        <span class="tag">Cross-Lingual Reasoning</span>
-      </p>
-    </div>
+      <section id="experience">
+        <h2>Research Experience</h2>
+        <ul>
+          <li><strong>Senior Research Engineer</strong>, A*STAR, Singapore<br />2019 – Present</li>
+          <li><strong>Part-Time PhD Student</strong>, Singapore University of Technology and Design<br />2024 – Present</li>
+        </ul>
+      </section>
 
-    <div class="paper">
-      <div class="paper-title">
-        Agentic AI and Process-Level Evaluation
-      </div>
+      <section id="education">
+        <h2>Education</h2>
+        <ul>
+          <li><strong>PhD</strong>, Singapore University of Technology and Design<br />2024 – Present</li>
+          <li><strong>Master's Degree</strong>, Nanyang Technological University, Singapore<br />2018 – 2019</li>
+          <li><strong>Bachelor's Degree</strong>, Wuhan University, China<br />2014 – 2018</li>
+        </ul>
+      </section>
 
-      <p>
-        I study multi-stage agentic systems, including process-level reliability,
-        error localization, tool-use evaluation, and reasoning trace analysis.
-        My interest is in understanding not only whether an AI system produces the
-        correct final answer, but also where and why errors occur during the reasoning
-        or tool-use process.
-      </p>
+      <section id="service">
+        <h2>Academic Service</h2>
+        <ul>
+          <li><strong>Reviewer.</strong> AAAI, ACL, EMNLP, CVPR, ICLR, and NeurIPS.</li>
+          <li><strong>Co-organizer.</strong> SemEval-2026 Task 7: Everyday Knowledge across Diverse Languages and Cultures.</li>
+          <li>Research and engineering support for multilingual NLP, machine translation, and LLM projects.</li>
+        </ul>
+      </section>
 
-      <p>
-        <span class="tag">AI Agents</span>
-        <span class="tag">Process Evaluation</span>
-        <span class="tag">Error Localization</span>
-        <span class="tag">Tool Use</span>
-        <span class="tag">LLM Evaluation</span>
-      </p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Research Experience</h2>
-
-    <ul>
-      <li>
-        <strong>Senior Research Engineer</strong>, A*STAR, Singapore<br />
-        2019 – Present
-      </li>
-      <li>
-        <strong>Part-Time PhD Student</strong>, Singapore University of Technology and Design<br />
-        2024 – Present
-      </li>
-    </ul>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-
-    <ul>
-      <li>
-        <strong>PhD</strong>, Singapore University of Technology and Design<br />
-        2024 – Present
-      </li>
-      <li>
-        <strong>Master's Degree</strong>, Nanyang Technological University, Singapore<br />
-        2018 – 2019
-      </li>
-      <li>
-        <strong>Bachelor's Degree</strong>, Wuhan University, China<br />
-        2014 – 2018
-      </li>
-    </ul>
-  </section>
-
-  <section id="service">
-    <h2>Academic Service</h2>
-
-    <ul>
-      <li>Reviewer for NLP and AI conferences.</li>
-      <li>Research and engineering support for multilingual NLP, machine translation, and LLM projects.</li>
-    </ul>
-  </section>
-
-  <div class="footer">
-    Last updated: June 2026.
-  </div>
-
-</main>
-```
-
+      <footer class="footer">Last updated: December 2026.</footer>
+    </main>
   </div>
 </body>
 </html>
